@@ -1,24 +1,33 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>ConectaLar - Home</title>
-</head>
-<body>
-  <header>
-    <h1>ConectaLar</h1>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="cadastro.html">Cadastrar Animal</a>
-      <a href="listagem.html">Quero Adotar</a>
-      <a href="doacoes.html">Doações</a>
-    </nav>
-  </header>
-  <main>
-    <h2>Adote um amigo em Itaquaquecetuba!</h2>
-    <p>Conectando ONGs, animais e pessoas.</p>
-    <a href="listagem.html">Quero Adotar</a>
-    <a href="doacoes.html">Quero Doar</a>
-  </main>
-</body>
-</html>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ConectaLar</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#fff;color:#000}header{background:#0B5ED7;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}nav a{color:#fff;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}.btn{display:inline-block;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}.w{background:#fff;color:#0B5ED7}.b{background:#FFA500;color:#000}section{padding:35px 20px;max-width:1000px;margin:auto}h2{text-align:center;color:#0B5ED7;margin-bottom:20px}.cards{display:flex;gap:15px;flex-wrap:wrap;justify-content:center}.card{border:2px solid #0B5ED7;border-radius:15px;padding:20px;width:280px;text-align:center;cursor:pointer}.pet{border:2px solid #000;border-radius:15px;width:280px;text-align:center;overflow:hidden;background:#fff}.pet img{width:100%;height:220px;object-fit:cover}.btn-conhecer{display:inline-block;margin:12px 0;padding:10px 22px;border:2px solid #0B5ED7;border-radius:8px;background:#fff;color:#0B5ED7;font-weight:bold;cursor:pointer}footer{background:#000;color:#fff;text-align:center;padding:20px;line-height:1.6}.hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:90px 20px}.fundo{position:absolute;top:0;left:0;width:100%;height:100%}.foto-fundo{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}.foto-fundo.ativa{opacity:1}.conteudo-hero{position:relative;z-index:2;text-shadow:2px 2px 6px #000}
+</style></head><body>
+<header><b>🐾 ConectaLar</b><nav><a href="index.html">Home</a><a href="cadastro.html">Cadastro</a><a href="listagem.html">Animais</a><a href="doar.html">Doar</a></nav></header>
+
+<div class="hero">
+<div class="fundo">
+<img class="foto-fundo ativa" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1000">
+<img class="foto-fundo" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=1000">
+<img class="foto-fundo" src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=1000">
+<img class="foto-fundo" src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=1000">
+<img class="foto-fundo" src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=1000">
+</div>
+<div class="conteudo-hero">
+<h1>ENCONTRE UM AMIGO</h1>
+<p style="margin:12px 0 20px">Adote um animal e mude uma vida.</p>
+<a class="btn w" href="doacoes.html">QUERO ADOTAR</a>
+<a class="btn b" href="doar.html">QUERO DOAR</a>
+</div>
+</div>
+
+<section><h2>COMO FUNCIONA - CLIQUE PARA IR</h2><div class="cards"><div class="card" onclick="location.href='cadastro.html'"><b>1. Cadastre-se 👆</b><p>Crie sua conta.</p></div><div class="card" onclick="location.href='listagem.html'"><b>2. Conheça os animais 👆</b><p>Veja os pets.</p></div><div class="card" onclick="location.href='doar.html'"><b>3. Adote e seja feliz 👆</b><p>Finalize sua adoção.</p></div></div></section>
+
+<section><h2>PETS EM DESTAQUE</h2><div class="cards">
+<div class="pet"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600"><h3 style="color:#0B5ED7;padding:10px">Bobi</h3><p>Cão • Pequeno • 1 ano</p><button class="btn-conhecer" onclick="location.href='listagem.html'">[ CONHECER ]</button></div>
+<div class="pet"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600"><h3 style="color:#0B5ED7;padding:10px">Luna</h3><p>Gato • Médio • 2 anos</p><button class="btn-conhecer" onclick="location.href='listagem.html'">[ CONHECER ]</button></div>
+<div class="pet"><img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600"><h3 style="color:#0B5ED7;padding:10px">Nina</h3><p>Cão • Médio • 3 anos</p><button class="btn-conhecer" onclick="location.href='listagem.html'">[ CONHECER ]</button></div>
+</div></section>
+
+<footer><b>ConectaLar - ONG</b><br>Encontre um amigo - Adoção responsável<br>Tenha consciência pra adotar 🐾</footer>
+<script>
+var fotos=document.querySelectorAll('.foto-fundo');var f=0;
+setInterval(function(){fotos[f].classList.remove('ativa');f=(f+1)%fotos.length;fotos[f].classList.add('ativa');},3000);
+</script></body></html>

@@ -1,44 +1,46 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>ConectaLar - Quero Adotar</title>
-</head>
-<body>
-  <header>
-    <h1>ConectaLar</h1>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="cadastro.html">Cadastrar Animal</a>
-      <a href="listagem.html">Quero Adotar</a>
-      <a href="doacoes.html">Doações</a>
-    </nav>
-  </header>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Animais - ConectaLar</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}header{background:#0B5ED7;padding:15px 20px}header a{color:#fff;text-decoration:none;font-weight:bold}h2{text-align:center;color:#0B5ED7;margin:20px}.lista{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;max-width:1000px;margin:auto;padding:0 15px 30px}.card{width:300px;border:2px solid #0B5ED7;border-radius:15px;overflow:hidden;background:#fff}.card img{width:100%;height:280px;object-fit:cover;cursor:pointer}.info{padding:15px;text-align:center}.info h3{color:#0B5ED7;font-size:20px;cursor:pointer}.status{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:20px;font-weight:bold;cursor:pointer;font-size:13px}.disp{background:#d4edda;color:#155724}.adotado{background:#f8d7da;color:#721c24}.btn{display:inline-block;margin-top:10px;padding:10px 20px;background:#FFA500;border-radius:20px;font-weight:bold;cursor:pointer}.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:10;justify-content:center;align-items:center;flex-direction:column;padding:20px}.modal img{max-width:90%;max-height:70%;border-radius:15px}.modal h3{color:#fff;margin-top:15px}.modal p{color:#fff}.fechar{color:#fff;font-size:30px;position:absolute;top:15px;right:25px;cursor:pointer}
+</style></head><body>
+<header><a href="index.html">← Voltar</a></header>
+<h2>🐾 ANIMAIS PARA ADOÇÃO</h2>
+<p style="text-align:center;margin-bottom:20px">Clique na foto para ver maior • Clique no nome para adotar</p>
 
-  <main>
-    <h2>Animais para Adoção</h2>
-    <input type="text" placeholder="Buscar por nome...">
-    <br><br>
+<div class="lista">
 
-    <div>
-      <h3>Rex - Cachorro - 2 anos</h3>
-      <p>Itaquaquecetuba - Porte Médio</p>
-      <a href="#">Quero Adotar</a>
-    </div>
-    <hr>
+<!-- 01 BOBI - CÃO MACHO -->
+<div class="card"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" onclick="abrir('Bobi','Cão • Macho • Pequeno • 1 ano • Disponível','https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800')"><div class="info"><h3 onclick="ir('Bobi')">01 - Bobi ♂️</h3><p>Cão • Macho • Pequeno • 1 ano</p><span class="status disp" onclick="ir('Bobi')">🟢 Disponível - Clique para Adotar</span></div></div>
 
-    <div>
-      <h3>Mia - Gata - 1 ano</h3>
-      <p>Itaquaquecetuba - Porte Pequeno</p>
-      <a href="#">Quero Adotar</a>
-    </div>
-    <hr>
+<!-- 02 LUNA - GATA FÊMEA -->
+<div class="card"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600" onclick="abrir('Luna','Gato • Fêmea • Médio • 2 anos • Disponível','https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800')"><div class="info"><h3 onclick="ir('Luna')">02 - Luna ♀️</h3><p>Gato • Fêmea • Médio • 2 anos</p><span class="status disp" onclick="ir('Luna')">🟢 Disponível - Clique para Adotar</span></div></div>
 
-    <div>
-      <h3>Thor - Cachorro - 3 anos</h3>
-      <p>Itaquaquecetuba - Porte Grande</p>
-      <a href="#">Quero Adotar</a>
-    </div>
-  </main>
-</body>
-</html>
+<!-- 03 THOR - CÃO MACHO -->
+<div class="card"><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" onclick="abrir('Thor','Cão • Macho • Médio • 2 anos • Disponível','https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800')"><div class="info"><h3 onclick="ir('Thor')">03 - Thor ♂️</h3><p>Cão • Macho • Médio • 2 anos</p><span class="status disp" onclick="ir('Thor')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+<!-- 04 NINA - CÃO FÊMEA -->
+<div class="card"><img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600" onclick="abrir('Nina','Cão • Fêmea • Médio • 3 anos • Disponível','https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800')"><div class="info"><h3 onclick="ir('Nina')">04 - Nina ♀️</h3><p>Cão • Fêmea • Médio • 3 anos</p><span class="status disp" onclick="ir('Nina')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+<!-- 05 MIA - GATA FÊMEA -->
+<div class="card"><img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600" onclick="abrir('Mia','Gato • Fêmea • Pequeno • 1 ano • Disponível','https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=800')"><div class="info"><h3 onclick="ir('Mia')">05 - Mia ♀️</h3><p>Gato • Fêmea • Pequeno • 1 ano</p><span class="status disp" onclick="ir('Mia')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+<!-- 06 MEL - GATA FÊMEA -->
+<div class="card"><img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=600" onclick="abrir('Mel','Gato • Fêmea • Médio • 4 anos • Disponível','https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=800')"><div class="info"><h3 onclick="ir('Mel')">06 - Mel ♀️</h3><p>Gato • Fêmea • Médio • 4 anos</p><span class="status disp" onclick="ir('Mel')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+<!-- 07 MAX - CÃO MACHO -->
+<div class="card"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" onclick="abrir('Max','Cão • Macho • Grande • 3 anos • Disponível','https://images.unsplash.com/photo-1552053831-71594a27632d?w=800')"><div class="info"><h3 onclick="ir('Max')">07 - Max ♂️</h3><p>Cão • Macho • Grande • 3 anos</p><span class="status disp" onclick="ir('Max')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+<!-- 08 BELLA - CÃO FÊMEA -->
+<div class="card"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600" onclick="abrir('Bella','Cão • Fêmea • Pequeno • 1 ano • Disponível','https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800')"><div class="info"><h3 onclick="ir('Bella')">08 - Bella ♀️</h3><p>Cão • Fêmea • Pequeno • 1 ano</p><span class="status disp" onclick="ir('Bella')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+<!-- 09 LOLA - GATA FÊMEA - CORRIGIDA -->
+<div class="card"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600" onclick="abrir('Lola','Gato • Fêmea • Médio • 2 anos • Disponível','https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=800')"><div class="info"><h3 onclick="ir('Lola')">09 - Lola ♀️</h3><p>Gato • Fêmea • Médio • 2 anos</p><span class="status disp" onclick="ir('Lola')">🟢 Disponível - Clique para Adotar</span></div></div>
+
+</div>
+
+<div class="modal" id="modal"><span class="fechar" onclick="fechar()">✖</span><img id="fotoGrande"><h3 id="nomeGrande"></h3><p id="infoGrande"></p><div class="btn" onclick="irDoModal()">QUERO ADOTAR ESSE 🧡</div></div>
+
+<script>
+var nomeAtual='';
+function abrir(nome,info,foto){nomeAtual=nome;document.getElementById('fotoGrande').src=foto;document.getElementById('nomeGrande').innerText=nome;document.getElementById('infoGrande').innerText=info;document.getElementById('modal').style.display='flex';}
+function fechar(){document.getElementById('modal').style.display='none';}
+function ir(nome){location.href='doacoes.html?pet='+nome;}
+function irDoModal(){ir(nomeAtual);}
+</script></body></html>

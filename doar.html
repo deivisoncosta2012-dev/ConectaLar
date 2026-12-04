@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Quero Doar - ConectaLar</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}header{background:#FFA500;padding:15px 20px}header a{color:#000;text-decoration:none;font-weight:bold}h2{text-align:center;color:#FF7A00;margin:20px}.opcoes{display:flex;gap:10px;justify-content:center;max-width:500px;margin:0 auto 15px;flex-wrap:wrap}.opcoes button{padding:13px 15px;border:2px solid #FFA500;background:#fff;border-radius:12px;font-weight:bold;cursor:pointer;font-size:14px}.opcoes button.ativo{background:#FFA500;color:#000}form{max-width:500px;margin:auto;background:#fff3cd;border:2px solid #FFA500;border-radius:15px;padding:25px}input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1.5px solid #000;border-radius:10px}button.enviar{width:100%;padding:14px;background:#FFA500;color:#000;border:none;border-radius:10px;font-weight:bold;cursor:pointer;font-size:16px}.pixbox{background:#fff;border:2px dashed #FFA500;border-radius:12px;padding:15px;text-align:center;margin:10px 0}.pixbox b{font-size:18px}.escondido{display:none}</style></head><body>
+<header><a href="index.html">← Voltar</a></header>
+<h2>🧡 O QUE VOCÊ QUER DOAR?</h2>
+
+<div class="opcoes">
+<button id="b1" class="ativo" onclick="mostrar('animal')">🐾 Doar Animal</button>
+<button id="b2" onclick="mostrar('racao')">🦴 Doar Ração</button>
+<button id="b3" onclick="mostrar('pix')">💰 Ajudar com Pix</button>
+</div>
+
+<!-- DOAR ANIMAL -->
+<form id="animal" onsubmit="alert('Obrigado! Seu animal foi cadastrado para doação!');return false">
+<input placeholder="Nome do animal que você quer doar" required>
+<select required><option value="">Tipo do animal</option><option>Cão</option><option>Gato</option><option>Outro</option></select>
+<select required><option value="">Porte</option><option>Pequeno</option><option>Médio</option><option>Grande</option></select>
+<input placeholder="Idade do animal" required>
+<input placeholder="Seu Nome" required>
+<input placeholder="Telefone / WhatsApp" required>
+<textarea placeholder="Por que você está doando? Ele é vacinado? É dócil?"></textarea>
+<button class="enviar">ENVIAR DOAÇÃO 🧡</button>
+</form>
+
+<!-- DOAR RAÇÃO -->
+<form id="racao" class="escondido" onsubmit="alert('Obrigado! Sua doação de ração foi registrada! Entraremos em contato para buscar.');return false">
+<input placeholder="Seu Nome" required>
+<input placeholder="Telefone / WhatsApp" required>
+<select required><option value="">O que você vai doar?</option><option>Ração para Cão</option><option>Ração para Gato</option><option>Areia / Petisco / Brinquedo</option><option>Remédio / Cobertor</option></select>
+<input placeholder="Quantidade (ex: 10kg, 2 pacotes)" required>
+<input placeholder="Sua cidade / bairro para busca" required>
+<textarea placeholder="Observação (ex: posso entregar, preciso que busquem...)"></textarea>
+<button class="enviar">QUERO DOAR RAÇÃO 🦴</button>
+</form>
+
+<!-- AJUDAR COM PIX -->
+<form id="pix" class="escondido" onsubmit="alert('Muito obrigado pela sua ajuda! ❤️');return false">
+<p style="text-align:center">Qualquer valor ajuda a comprar ração e remédio!</p>
+<div class="pixbox">💰 CHAVE PIX<br><b>COLOQUE SUA CHAVE PIX AQUI</b><br><small>Copia e cola no seu banco</small></div>
+<input placeholder="Seu Nome (opcional)">
+<input placeholder="Valor que você quer ajudar (ex: R$ 20)" >
+<textarea placeholder="Quer deixar uma mensagem?"></textarea>
+<button class="enviar">JÁ FIZ O PIX, AVISAR ❤️</button>
+</form>
+
+<script>
+function mostrar(tipo){
+document.getElementById('animal').classList.add('escondido');
+document.getElementById('racao').classList.add('escondido');
+document.getElementById('pix').classList.add('escondido');
+document.getElementById('b1').classList.remove('ativo');
+document.getElementById('b2').classList.remove('ativo');
+document.getElementById('b3').classList.remove('ativo');
+document.getElementById(tipo).classList.remove('escondido');
+if(tipo=='animal') document.getElementById('b1').classList.add('ativo');
+if(tipo=='racao') document.getElementById('b2').classList.add('ativo');
+if(tipo=='pix') document.getElementById('b3').classList.add('ativo');
+}
+</script></body></html>

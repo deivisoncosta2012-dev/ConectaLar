@@ -1,40 +1,14 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>ConectaLar - Doações</title>
-</head>
-<body>
-  <header>
-    <h1>ConectaLar</h1>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="cadastro.html">Cadastrar Animal</a>
-      <a href="listagem.html">Quero Adotar</a>
-      <a href="doacoes.html">Doações</a>
-    </nav>
-  </header>
-
-  <main>
-    <h2>Ajude a ONG Caiuby</h2>
-    <p>Doar Ração | Doar Dinheiro | Doar Medicamento</p>
-
-    <form>
-      <label>Seu nome:</label><br>
-      <input type="text"><br><br>
-
-      <label>Tipo de doação:</label><br>
-      <select>
-        <option>Ração</option>
-        <option>Dinheiro</option>
-        <option>Medicamento</option>
-      </select><br><br>
-
-      <label>Valor / Quantidade:</label><br>
-      <input type="text" placeholder="Ex: 10kg ou R$ 50"><br><br>
-
-      <button type="submit">Confirmar Doação</button>
-    </form>
-  </main>
-</body>
-</html>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Adotar - ConectaLar</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}header{background:#0B5ED7;color:#fff;padding:15px 20px}header a{color:#fff;text-decoration:none;font-weight:bold}h2{text-align:center;color:#0B5ED7;margin:25px}form{max-width:500px;margin:auto;background:#f4f7ff;border:2px solid #0B5ED7;border-radius:15px;padding:25px}input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1.5px solid #000;border-radius:10px}button{width:100%;padding:14px;background:#0B5ED7;color:#fff;border:none;border-radius:10px;font-weight:bold;cursor:pointer}#escolhido{background:#0B5ED7;color:#fff;text-align:center;padding:15px;border-radius:12px;max-width:500px;margin:0 auto 20px;display:none}</style></head><body>
+<header><a href="index.html">← Voltar</a></header><h2>QUERO ADOTAR</h2>
+<div id="escolhido"></div>
+<form onsubmit="alert('Pedido enviado! A ONG vai te chamar!');return false">
+<input id="pet" placeholder="Nome do Animal que você quer adotar" required>
+<input placeholder="Seu Nome" required>
+<input placeholder="Telefone / WhatsApp" required>
+<textarea placeholder="Por que você quer adotar esse pet?"></textarea>
+<button>ENVIAR PEDIDO DE ADOÇÃO</button></form>
+<script>
+var params=new URLSearchParams(window.location.search);
+var pet=params.get('pet');
+if(pet){document.getElementById('escolhido').style.display='block';document.getElementById('escolhido').innerHTML='🐾 Você escolheu: <b>'+pet+'</b> - Complete para adotar!';document.getElementById('pet').value=pet;}
+</script></body></html>
